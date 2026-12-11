@@ -72,6 +72,16 @@ function showAll() {
   shownCount = allMeals.length;
   updateMessage();
 }
+function updateMessage() {
+  var message = document.getElementById("message");
+  var showAllBtn = document.getElementById("showAllBtn");
+  message.textContent = "Showing " + shownCount + " of " + allMeals.length + " meals found.";
+  showAllBtn.disabled = (shownCount >= allMeals.length);
+}
 
+// Press Enter in the search box to search
+document.getElementById("mealbox").addEventListener("keydown", function (e) {
+  if (e.key === "Enter") { connect(); }
+});
 
 
