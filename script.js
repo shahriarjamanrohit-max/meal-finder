@@ -19,3 +19,9 @@ function display(data) {
   var oldcontent = document.getElementById("showarea");
   var message = document.getElementById("message");
   var showAllBtn = document.getElementById("showAllBtn");
+
+    oldcontent.textContent = "";
+  window.scrollTo(0, 0);
+  allMeals = [];
+  shownCount = 0;
+  showAllBtn.disabled = true;
