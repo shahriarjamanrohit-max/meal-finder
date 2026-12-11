@@ -13,3 +13,9 @@ function connect() {
       console.log(err);
     });
 }
+
+function display(data) {
+  console.log(data);
+  var oldcontent = document.getElementById("showarea");
+  var message = document.getElementById("message");
+  var showAllBtn = document.getElementById("showAllBtn");
