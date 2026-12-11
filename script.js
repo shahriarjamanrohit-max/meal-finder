@@ -67,7 +67,11 @@ function addMeals(start, end) {
   }
 }
 
-
+function showAll() {
+  addMeals(shownCount, allMeals.length);
+  shownCount = allMeals.length;
+  updateMessage();
+}
 
 
 
