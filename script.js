@@ -25,3 +25,9 @@ function display(data) {
   allMeals = [];
   shownCount = 0;
   showAllBtn.disabled = true;
+
+   if (data.meals === null) {
+    message.textContent = "No meals found. Try another word.";
+    return;
+  }
+}
