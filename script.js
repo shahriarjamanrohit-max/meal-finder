@@ -30,4 +30,21 @@ function display(data) {
     message.textContent = "No meals found. Try another word.";
     return;
   }
+
+   allMeals = data.meals;
+
+  var wanted = parseInt(document.getElementById("countbox").value);
+  if (isNaN(wanted) || wanted < 1) {
+    wanted = 1;
+  }
+  if (wanted > allMeals.length) {
+    wanted = allMeals.length;
+  }
+
+  addMeals(0, wanted);
+  shownCount = wanted;
+  updateMessage();
 }
+
+
+
